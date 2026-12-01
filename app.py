@@ -175,14 +175,13 @@ if s == 1:
     st.write("")
     c1, c2 = st.columns([1.15, 1], gap="large", vertical_alignment="center")
     with c1:
+        phoenix_uri = _img_data_uri("phoenix_logo.png")
         st.markdown(
-            """
+            f"""
             <div class="gh-card">
-              <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;">
                 <h2>Arize-ai/<br>phoenix</h2>
-                <div style="background:#111827;color:#38bdf8;padding:12px 16px;border-radius:8px;font-weight:700;font-size:1rem;">
-                  🔥 PHOENIX
-                </div>
+                <img src="{phoenix_uri}" alt="Arize Phoenix" style="height:64px;width:auto;border-radius:8px;">
               </div>
               <p>Open-source AI observability &amp; evaluation platform. Trace, evaluate,
               and monitor ML models, LLMs, RAG pipelines, and AI agents using OpenTelemetry.</p>
@@ -211,9 +210,9 @@ if s == 1:
                 Thiago Augusto Pereira da Silva<br>
                 Janiallyson da Silva Paiva
               </div>
-              <div style="margin-top:44px; display:flex; justify-content:center; gap:32px; align-items:center;">
-                <img src="{ufrn_uri}" alt="UFRN" style="height:44px; width:auto; background:transparent;">
-                <img src="{imd_uri}" alt="Metrópole Digital" style="height:44px; width:auto; background:transparent;">
+              <div style="margin-top:40px; display:flex; justify-content:center; gap:24px; align-items:center;">
+                <img src="{ufrn_uri}" alt="UFRN" style="height:30px; width:auto; background:transparent;">
+                <img src="{imd_uri}" alt="Metrópole Digital" style="height:30px; width:auto; background:transparent;">
               </div>
             </div>
             """,
