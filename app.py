@@ -7,6 +7,9 @@ Execução:
 """
 from __future__ import annotations
 
+import base64
+from pathlib import Path
+
 import numpy as np
 import plotly.graph_objects as go
 import streamlit as st
@@ -26,6 +29,12 @@ if "slide" not in st.session_state:
 
 def ir_para(n: int) -> None:
     st.session_state.slide = max(1, min(TOTAL_SLIDES, n))
+
+
+@st.cache_data
+def _img_data_uri(filename: str) -> str:
+    data = (Path(__file__).parent / "assets" / filename).read_bytes()
+    return f"data:image/png;base64,{base64.b64encode(data).decode('ascii')}"
 
 
 # ------------------------------------------------------------------ CSS / Tema do Seminário
@@ -188,8 +197,10 @@ if s == 1:
             unsafe_allow_html=True,
         )
     with c2:
+        ufrn_uri = _img_data_uri("ufrn.png")
+        imd_uri = _img_data_uri("metropole_digital.png")
         st.markdown(
-            """
+            f"""
             <div style="text-align:center; padding: 20px 10px;">
               <h1 style="font-size:2.7rem; font-weight:700; color:#fff; margin-bottom:6px;">Arize Phoenix</h1>
               <p style="color:#9fb2c9; font-size:1.05rem; margin-bottom:28px;">
@@ -200,9 +211,9 @@ if s == 1:
                 Thiago Augusto Pereira da Silva<br>
                 Janiallyson da Silva Paiva
               </div>
-              <div style="margin-top:48px; display:flex; justify-content:center; gap:28px; align-items:center; opacity:0.9;">
-                <span style="font-size:1.5rem; font-weight:800; color:#38bdf8;">UFRN</span>
-                <span style="font-size:1.25rem; font-weight:500; color:#94a3b8;">metrópole <small>DIGITAL</small></span>
+              <div style="margin-top:44px; display:flex; justify-content:center; gap:32px; align-items:center;">
+                <img src="{ufrn_uri}" alt="UFRN" style="height:44px; width:auto; background:transparent;">
+                <img src="{imd_uri}" alt="Metrópole Digital" style="height:44px; width:auto; background:transparent;">
               </div>
             </div>
             """,
