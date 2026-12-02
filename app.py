@@ -266,7 +266,7 @@ elif s == 3:
               <u>observabilidade, tracing, avaliação e monitoramento de sistemas de Machine Learning, LLMs, RAG e Agentes</u>,
               do notebook à produção.</p>
               <p><u>Funciona com traces OpenTelemetry, embeddings, texto e dados estruturados</u>
-              (incluindo <b>LLM-as-a-judge</b> para avaliar alucinação, toxicidade e relevância de contexto).</p>
+              (incluindo também o usuo do <b>LLM-as-a-judge</b> para uma avaliação mais rica).</p>
               <p><b>Diferencial:</b> Captura cada etapa da inferência em tempo real e projeta embeddings em 2D/3D (UMAP) para revelar clusters de falha e <i>drift</i> visualmente.</p>
             </div>
             """,
