@@ -32,9 +32,14 @@ def ir_para(n: int) -> None:
 
 
 @st.cache_data
-def _img_data_uri(filename: str) -> str:
+def _img_data_uri_cached(filename: str, mtime_ns: int) -> str:
     data = (Path(__file__).parent / "assets" / filename).read_bytes()
     return f"data:image/png;base64,{base64.b64encode(data).decode('ascii')}"
+
+
+def _img_data_uri(filename: str) -> str:
+    path = Path(__file__).parent / "assets" / filename
+    return _img_data_uri_cached(filename, path.stat().st_mtime_ns)
 
 
 # ------------------------------------------------------------------ CSS / Tema do Seminário
