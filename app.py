@@ -275,31 +275,8 @@ elif s == 3:
 
 elif s == 4:
     st.markdown('<div class="slide-title">O PROBLEMA REAL</div><div class="accent-bar"></div>', unsafe_allow_html=True)
-    c1, c2 = st.columns([1, 1.1], gap="large", vertical_alignment="top")
+    c1, c2 = st.columns([1.1, 1], gap="large", vertical_alignment="top")
     with c1:
-        st.markdown(
-            """
-            <div class="body-txt">
-              <p>Modelos de Machine Learning e aplicações com LLMs raramente quebram com um erro HTTP 500 —
-              eles continuam respondendo <b>HTTP 200</b> enquanto entregam previsões enviesadas, alucinações ou respostas fora de contexto.</p>
-              <p><b>Casos reais emblemáticos:</b> a <b>Zillow</b> acumulou prejuízo superior a <b>US$ 300 milhões</b> após <i>drift</i> severo no Zestimate;
-              já na era de LLMs, o chatbot da <b>Air Canada</b> inventou uma política de reembolso inexistente e a empresa foi condenada judicialmente a honrá-la.</p>
-              <p>Sem rastreamento de traces, avaliação contínua e detecção de <i>drift</i>, a equipe só descobre a degradação quando o negócio já foi afetado.</p>
-            </div>
-            <div style="background:#0c1c30;border:1px solid #1e3a5f;border-radius:8px;padding:18px 20px;margin-top:16px;">
-              <div style="color:#38bdf8;font-size:1.2rem;font-weight:700;margin-bottom:6px;">Falha Silenciosa em Produção</div>
-              <p style="color:#cbd5e1;font-size:0.94rem;line-height:1.5;margin-bottom:10px;">
-                “A maioria das equipes só percebe a degradação de seu modelo de IA ou agente quando um indicador de negócio ou um cliente é impactado.”
-              </p>
-              <div style="display:flex;justify-content:space-between;color:#94a3b8;font-size:0.85rem;">
-                <span>• Data &amp; Embedding Drift</span>
-                <span>• Alucinação / RAG ruim</span>
-              </div>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-    with c2:
         exame_uri = _img_data_uri("exame_agentes.png")
         st.markdown(
             f"""
@@ -323,6 +300,26 @@ elif s == 4:
               </div>
               <div style="font-size:0.84rem;color:#94a3b8;border-top:1px solid rgba(255,255,255,0.12);padding-top:10px;">
                 Fonte: <a href="https://exame.com/inteligencia-artificial/por-que-74-das-empresas-ja-desligaram-algum-agente-de-ia-que-colocaram-no-ar/" target="_blank" style="color:#38bdf8;text-decoration:underline;">Exame — Por que 74% das empresas já desligaram algum agente de IA que colocaram no ar</a>
+              </div>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+    with c2:
+        st.markdown(
+            """
+            <div class="body-txt">
+              <p>Modelos de Machine Learning e aplicações com LLMs raramente quebram com um erro HTTP 500 —
+              eles continuam respondendo <b>HTTP 200</b> enquanto entregam previsões enviesadas, alucinações ou respostas fora de contexto.</p>
+            </div>
+            <div style="background:#0c1c30;border:1px solid #1e3a5f;border-radius:8px;padding:18px 20px;margin-top:16px;">
+              <div style="color:#38bdf8;font-size:1.2rem;font-weight:700;margin-bottom:6px;">Falha Silenciosa em Produção</div>
+              <p style="color:#cbd5e1;font-size:0.94rem;line-height:1.5;margin-bottom:10px;">
+                “A maioria das equipes só percebe a degradação de seu modelo de IA ou agente quando um indicador de negócio ou um cliente é impactado.”
+              </p>
+              <div style="display:flex;justify-content:space-between;color:#94a3b8;font-size:0.85rem;">
+                <span>• Data &amp; Embedding Drift</span>
+                <span>• Alucinação / RAG ruim</span>
               </div>
             </div>
             """,
