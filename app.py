@@ -317,16 +317,6 @@ elif s == 4:
               <p>Modelos de Machine Learning e aplicações com LLMs raramente quebram com um erro HTTP 500 —
               eles continuam respondendo <b>HTTP 200</b> enquanto entregam previsões enviesadas, alucinações ou respostas fora de contexto.</p>
             </div>
-            <div style="background:#0c1c30;border:1px solid #1e3a5f;border-radius:8px;padding:18px 20px;margin-top:16px;">
-              <div style="color:#38bdf8;font-size:1.2rem;font-weight:700;margin-bottom:6px;">Falha Silenciosa em Produção</div>
-              <p style="color:#cbd5e1;font-size:0.94rem;line-height:1.5;margin-bottom:10px;">
-                “A maioria das equipes só percebe a degradação de seu modelo de IA ou agente quando um indicador de negócio ou um cliente é impactado.”
-              </p>
-              <div style="display:flex;justify-content:space-between;color:#94a3b8;font-size:0.85rem;">
-                <span>• Data &amp; Embedding Drift</span>
-                <span>• Alucinação / RAG ruim</span>
-              </div>
-            </div>
             """,
             unsafe_allow_html=True,
         )
