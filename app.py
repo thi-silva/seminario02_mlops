@@ -275,7 +275,7 @@ elif s == 3:
 
 elif s == 4:
     st.markdown('<div class="slide-title">O PROBLEMA REAL</div><div class="accent-bar"></div>', unsafe_allow_html=True)
-    c1, c2 = st.columns([1.05, 1], gap="large", vertical_alignment="center")
+    c1, c2 = st.columns([1, 1.1], gap="large", vertical_alignment="top")
     with c1:
         st.markdown(
             """
@@ -286,21 +286,43 @@ elif s == 4:
               já na era de LLMs, o chatbot da <b>Air Canada</b> inventou uma política de reembolso inexistente e a empresa foi condenada judicialmente a honrá-la.</p>
               <p>Sem rastreamento de traces, avaliação contínua e detecção de <i>drift</i>, a equipe só descobre a degradação quando o negócio já foi afetado.</p>
             </div>
+            <div style="background:#0c1c30;border:1px solid #1e3a5f;border-radius:8px;padding:18px 20px;margin-top:16px;">
+              <div style="color:#38bdf8;font-size:1.2rem;font-weight:700;margin-bottom:6px;">Falha Silenciosa em Produção</div>
+              <p style="color:#cbd5e1;font-size:0.94rem;line-height:1.5;margin-bottom:10px;">
+                “A maioria das equipes só percebe a degradação de seu modelo de IA ou agente quando um indicador de negócio ou um cliente é impactado.”
+              </p>
+              <div style="display:flex;justify-content:space-between;color:#94a3b8;font-size:0.85rem;">
+                <span>• Data &amp; Embedding Drift</span>
+                <span>• Alucinação / RAG ruim</span>
+              </div>
+            </div>
             """,
             unsafe_allow_html=True,
         )
     with c2:
+        exame_uri = _img_data_uri("exame_agentes.png")
         st.markdown(
-            """
-            <div style="background:#0c1c30;border:1px solid #1e3a5f;border-radius:8px;padding:24px;">
-              <div style="color:#38bdf8;font-size:1.5rem;font-weight:700;margin-bottom:8px;">Falha Silenciosa em Produção</div>
-              <p style="color:#cbd5e1;font-size:0.98rem;line-height:1.55;">
-                “A maioria das equipes só percebe a degradação de seu modelo de IA ou agente quando um indicador de negócio ou um cliente é impactado.”
-              </p>
-              <hr style="border-color:rgba(255,255,255,0.12);">
-              <div style="display:flex;justify-content:space-between;color:#94a3b8;font-size:0.88rem;">
-                <span>• Data &amp; Embedding Drift</span>
-                <span>• Alucinação / RAG ruim</span>
+            f"""
+            <div style="background:#0c1c30;border:1px solid #1e3a5f;border-radius:8px;padding:18px 20px;">
+              <img src="{exame_uri}" alt="Matéria Exame: Por que 74% das empresas já desligaram algum agente de IA que colocaram no ar" style="width:100%;height:auto;border-radius:6px;margin-bottom:14px;">
+              <div style="color:#d8e0ea;font-size:0.95rem;line-height:1.58;">
+                <p style="margin-bottom:10px;">
+                  Segundo a pesquisa, falhas de governança estão entre os principais motivos para os recuos.
+                  A exposição de informações pessoais de clientes aparece como um dos problemas mais citados,
+                  seguida por respostas incorretas geradas pelos sistemas e riscos para a reputação das marcas.
+                </p>
+                <p style="margin-bottom:10px;">
+                  Outro obstáculo é a <b>falta de auditabilidade</b>. Em alguns casos, a empresa não consegue
+                  identificar com precisão por que o agente tomou determinada decisão ou produziu uma resposta.
+                </p>
+                <p style="margin-bottom:12px;">
+                  Isso é especialmente relevante em sistemas que podem executar ações, e não apenas responder perguntas.
+                  Um agente conectado a sistemas internos pode consultar informações, alterar registros ou encaminhar
+                  solicitações. Um erro, portanto, pode ter consequências além de uma resposta inadequada.
+                </p>
+              </div>
+              <div style="font-size:0.84rem;color:#94a3b8;border-top:1px solid rgba(255,255,255,0.12);padding-top:10px;">
+                Fonte: <a href="https://exame.com/inteligencia-artificial/por-que-74-das-empresas-ja-desligaram-algum-agente-de-ia-que-colocaram-no-ar/" target="_blank" style="color:#38bdf8;text-decoration:underline;">Exame — Por que 74% das empresas já desligaram algum agente de IA que colocaram no ar</a>
               </div>
             </div>
             """,
