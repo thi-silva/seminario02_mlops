@@ -153,7 +153,7 @@ with st.sidebar:
         "01 · Capa (Arize Phoenix)",
         "02 · Sumário",
         "03 · O que é o Arize Phoenix",
-        "04 · O Problema Real",
+        "04 · Detalhando o problema",
         "05 · Degradação em Produção",
         "06 · Soluções da Ferramenta",
         "07 · Pilar 1: Tracing",
@@ -226,7 +226,7 @@ if s == 1:
 elif s == 2:
     st.markdown('<div class="slide-title">SUMÁRIO</div><div class="accent-bar"></div>', unsafe_allow_html=True)
     c1, c2 = st.columns(2, gap="large")
-    esq = [("01", "O que é o Arize Phoenix", 3), ("02", "O Problema Real", 4), ("03", "Soluções da Ferramenta", 6), ("04", "Demonstração Prática", 11)]
+    esq = [("01", "O que é o Arize Phoenix", 3), ("02", "Detalhando o problema", 4), ("03", "Soluções da Ferramenta", 6), ("04", "Demonstração Prática", 11)]
     dir_ = [("05", "Vantagens de Uso", 12), ("06", "Limitações e Boas Práticas", 13), ("07", "Conclusão", 14)]
     with c1:
         for num, tit, dest in esq:
@@ -279,7 +279,7 @@ elif s == 3:
         )
 
 elif s == 4:
-    st.markdown('<div class="slide-title">O PROBLEMA REAL</div><div class="accent-bar"></div>', unsafe_allow_html=True)
+    st.markdown('<div class="slide-title">DETALHANDO O PROBLEMA</div><div class="accent-bar"></div>', unsafe_allow_html=True)
     c1, c2 = st.columns([1.1, 1], gap="large", vertical_alignment="top")
     with c1:
         exame_uri = _img_data_uri("exame_agentes.png")
