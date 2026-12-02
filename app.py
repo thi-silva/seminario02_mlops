@@ -21,7 +21,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-TOTAL_SLIDES = 16
+TOTAL_SLIDES = 15
 
 if "slide" not in st.session_state:
     st.session_state.slide = 1
@@ -158,9 +158,8 @@ with st.sidebar:
         "11 · Demonstração Prática",
         "12 · Vantagens de Uso",
         "13 · Limitações e Boas Práticas",
-        "14 · Comparativo de Ferramentas",
-        "15 · Conclusão",
-        "16 · Obrigado",
+        "14 · Conclusão",
+        "15 · Obrigado",
     ]
     escolha = st.selectbox("Ir para slide:", nomes_slides, index=st.session_state.slide - 1)
     idx_esc = nomes_slides.index(escolha) + 1
@@ -223,7 +222,7 @@ elif s == 2:
     st.markdown('<div class="slide-title">SUMÁRIO</div><div class="accent-bar"></div>', unsafe_allow_html=True)
     c1, c2 = st.columns(2, gap="large")
     esq = [("01", "O que é o Arize Phoenix", 3), ("02", "O Problema Real", 4), ("03", "Soluções da Ferramenta", 6), ("04", "Demonstração Prática", 11)]
-    dir_ = [("05", "Vantagens de Uso", 12), ("06", "Limitações e Boas Práticas", 13), ("07", "Comparativo de Ferramentas", 14), ("08", "Conclusão", 15)]
+    dir_ = [("05", "Vantagens de Uso", 12), ("06", "Limitações e Boas Práticas", 13), ("07", "Conclusão", 14)]
     with c1:
         for num, tit, dest in esq:
             ca, cb = st.columns([5, 1.3], vertical_alignment="center")
@@ -551,44 +550,6 @@ elif s == 13:
         )
 
 elif s == 14:
-    c1, c2 = st.columns([1.1, 1], gap="large", vertical_alignment="center")
-    with c1:
-        st.markdown(
-            """
-            <div style="border-left:2px solid rgba(255,255,255,0.25);padding-left:20px;">
-              <div style="margin-bottom:26px;">
-                <span style="background:#0f172a;color:#38bdf8;padding:4px 12px;border-radius:4px;font-weight:700;">ARIZE PHOENIX</span>
-                <ul class="body-txt" style="font-size:0.95rem;margin-top:10px;">
-                  <li>Observabilidade profunda de <b>LLMs, RAG e Agentes</b>.</li>
-                  <li>Tracing nativo via <b>OpenTelemetry</b> (latência, tokens, spans).</li>
-                  <li>Análise visual de <b>embeddings (UMAP)</b> e experimentos de prompts.</li>
-                </ul>
-              </div>
-              <div>
-                <span style="background:#dc2626;color:#fff;padding:4px 12px;border-radius:4px;font-weight:700;">EVIDENTLY AI</span>
-                <ul class="body-txt" style="font-size:0.95rem;margin-top:10px;">
-                  <li>Foco forte em <b>ML Clássico (tabular)</b> e avaliação de LLMs.</li>
-                  <li>Testes estatísticos (K-S, Wasserstein, PSI) direto no Pandas.</li>
-                  <li>Relatórios HTML e <b>Test Suites (PASS/FAIL)</b> prontos para CI/CD.</li>
-                </ul>
-              </div>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-    with c2:
-        st.markdown('<div class="slide-title">COMPARATIVO DE FERRAMENTAS</div><div class="accent-bar"></div>', unsafe_allow_html=True)
-        st.markdown(
-            """
-            <div class="body-txt">
-              <p style="font-size:1.25rem;color:#fff;"><b>Não se trata de qual ferramenta é melhor</b></p>
-              <p>A escolha depende do tipo de sistema em produção: <b>Evidently AI</b> brilha em pipelines tabulares e CI/CD estatístico; <b>Arize Phoenix</b> brilha em rastreamento profundo de LLMs, RAG, Agentes e embeddings.</p>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-
-elif s == 15:
     c1, c2 = st.columns([1, 1.1], gap="large", vertical_alignment="center")
     with c1:
         st.markdown('<div class="slide-title">CONCLUSÃO</div><div class="accent-bar"></div>', unsafe_allow_html=True)
@@ -619,7 +580,7 @@ elif s == 15:
             unsafe_allow_html=True,
         )
 
-elif s == 16:
+elif s == 15:
     st.markdown(
         """
         <div style="height:60vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;">
