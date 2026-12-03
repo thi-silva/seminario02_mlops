@@ -379,7 +379,7 @@ elif s == 7:
             unsafe_allow_html=True,
         )
     with c2:
-        st.markdown('<div class="slide-title">TRACING &amp; SPANS</div><div class="accent-bar"></div>', unsafe_allow_html=True)
+        st.markdown('<div class="slide-title">TRACING</div><div class="accent-bar"></div>', unsafe_allow_html=True)
         st.markdown(
             """
             <div class="body-txt">
