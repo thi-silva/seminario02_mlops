@@ -279,7 +279,7 @@ elif s == 3:
         )
 
 elif s == 4:
-    st.markdown('<div class="slide-title">DETALHANDO O PROBLEMA</div><div class="accent-bar"></div>', unsafe_allow_html=True)
+    st.markdown('<div class="slide-title">PLATAFORMAS DE TESTE</div><div class="accent-bar"></div>', unsafe_allow_html=True)
     c1, c2 = st.columns([1.1, 1], gap="large", vertical_alignment="top")
     with c1:
         exame_uri = _img_data_uri("exame_agentes.png")
@@ -322,70 +322,35 @@ elif s == 4:
         )
 
 elif s == 5:
-    c1, c2 = st.columns([1.15, 1], gap="large", vertical_alignment="top")
-    with c1:
-        gov_uri = _img_data_uri("ia_governanca_openai.png")
-        st.markdown(
-            f"""
-            <div style="background:#0c1c30;border:1px solid #1e3a5f;border-radius:8px;padding:18px 20px;">
-              <img src="{gov_uri}" alt="IA sem governança virou passivo jurídico" style="width:100%;height:auto;border-radius:6px;margin-bottom:14px;">
-              <div style="color:#ffffff;font-size:1.12rem;font-weight:700;margin-bottom:8px;">
-                O problema da IA sem governança nas empresas
-              </div>
-              <div style="color:#d8e0ea;font-size:0.93rem;line-height:1.55;">
-                <p style="margin-bottom:10px;">
-                  A maioria das organizações que adotam IA generativa enfrenta um vácuo de controle. Não há
-                  visibilidade sobre <i>quais</i> dados estão sendo enviados aos modelos, <i>quem</i> está usando essas
-                  ferramentas, nem <i>como</i> as respostas estão sendo geradas e consumidas. É o que se convencionou
-                  chamar de <b>Shadow AI</b>: o uso descontrolado de ferramentas de IA fora do radar das equipes de
-                  segurança e compliance.
-                </p>
-                <p style="margin-bottom:6px;">Os riscos concretos incluem:</p>
-                <ul style="margin:0;padding-left:20px;line-height:1.55;">
-                  <li>Vazamento de dados pessoais e sensíveis através de prompts (violação direta da LGPD).</li>
-                  <li>Ataques de <i>prompt injection</i> que manipulam o modelo para revelar informações confidenciais ou gerar conteúdo proibido.</li>
-                  <li><i>Excessive agency</i> — agentes de IA com permissões além do escopo previsto, acessando dados que não deveriam.</li>
-                  <li>Respostas tóxicas, enviesadas ou perigosas chegando a clientes e usuários finais.</li>
-                  <li>Impossibilidade de comprovar conformidade diante de reguladores e auditores.</li>
-                </ul>
-              </div>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-    with c2:
-        st.markdown(
-            """
-            <div class="white-box">
-              <h3>Os modelos de IA perdem precisão após a implementação à medida que os dados mudam.</h3>
-              <p>Um modelo de ML que inicialmente identificou quase todos os casos em risco teve sua taxa de acerto reduzida de <b>0,99 para 0,58</b> após a implementação, devido à mudança nos dados de entrada.</p>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-        st.markdown('<div style="text-align:center;font-size:1.15rem;color:#eef2f7;margin:6px 0;">Comparativo da taxa de acerto após mudança dos dados</div>', unsafe_allow_html=True)
-        fig = go.Figure(
-            go.Scatter(
-                x=["Antes", "Depois"],
-                y=[0.99, 0.58],
-                mode="lines+markers+text",
-                text=["0,99", "0,58"],
-                textposition="top center",
-                line=dict(color="#ef4444", width=3.5),
-                marker=dict(size=11, color="#ef4444"),
-                name="Degradação",
-            )
-        )
-        fig.update_layout(
-            height=290,
-            paper_bgcolor="rgba(0,0,0,0)",
-            plot_bgcolor="rgba(0,0,0,0)",
-            font=dict(color="#e2e8f0"),
-            yaxis=dict(range=[0, 1.1], gridcolor="rgba(255,255,255,0.15)"),
-            xaxis=dict(showgrid=False),
-            margin=dict(l=20, r=20, t=24, b=20),
-        )
-        st.plotly_chart(fig, width="stretch")
+    gov_uri = _img_data_uri("ia_governanca_openai.png")
+    st.markdown(
+        f"""
+        <div style="background:#0c1c30;border:1px solid #1e3a5f;border-radius:8px;padding:22px 26px;max-width:980px;margin:0 auto;">
+          <img src="{gov_uri}" alt="IA sem governança virou passivo jurídico" style="width:100%;height:auto;border-radius:6px;margin-bottom:16px;">
+          <div style="color:#ffffff;font-size:1.2rem;font-weight:700;margin-bottom:10px;">
+            O problema da IA sem governança nas empresas
+          </div>
+          <div style="color:#d8e0ea;font-size:1rem;line-height:1.6;">
+            <p style="margin-bottom:12px;">
+              A maioria das organizações que adotam IA generativa enfrenta um vácuo de controle. Não há
+              visibilidade sobre <i>quais</i> dados estão sendo enviados aos modelos, <i>quem</i> está usando essas
+              ferramentas, nem <i>como</i> as respostas estão sendo geradas e consumidas. É o que se convencionou
+              chamar de <b>Shadow AI</b>: o uso descontrolado de ferramentas de IA fora do radar das equipes de
+              segurança e compliance.
+            </p>
+            <p style="margin-bottom:8px;">Os riscos concretos incluem:</p>
+            <ul style="margin:0;padding-left:22px;line-height:1.6;">
+              <li>Vazamento de dados pessoais e sensíveis através de prompts (violação direta da LGPD).</li>
+              <li>Ataques de <i>prompt injection</i> que manipulam o modelo para revelar informações confidenciais ou gerar conteúdo proibido.</li>
+              <li><i>Excessive agency</i> — agentes de IA com permissões além do escopo previsto, acessando dados que não deveriam.</li>
+              <li>Respostas tóxicas, enviesadas ou perigosas chegando a clientes e usuários finais.</li>
+              <li>Impossibilidade de comprovar conformidade diante de reguladores e auditores.</li>
+            </ul>
+          </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
 elif s == 6:
     st.markdown('<div class="slide-title">SOLUÇÕES DA FERRAMENTA</div><div class="accent-bar"></div>', unsafe_allow_html=True)
