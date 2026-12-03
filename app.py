@@ -356,7 +356,7 @@ elif s == 6:
     st.markdown('<div class="slide-title">SOLUÇÕES DA FERRAMENTA</div><div class="accent-bar"></div>', unsafe_allow_html=True)
     c1, c2 = st.columns([0.9, 1.6], gap="large", vertical_alignment="center")
     with c1:
-        st.markdown('<div class="body-txt"><p>O Arize Phoenix é dividido em <b>três pilares claros</b> para o acompanhamento completo do modelo em produção:</p></div>', unsafe_allow_html=True)
+        st.markdown('<div class="body-txt"><p>O Arize Phoenix AI possui <b>três ferramentas centrais</b> para o monitoriamento completo do modelo em produção:</p></div>', unsafe_allow_html=True)
     with c2:
         p1, p2, p3 = st.columns(3, gap="medium")
         p1.markdown('<div class="pillar-card"><h4>1. Tracing</h4><p>Rastreamento passo a passo via OpenTelemetry (latência, tokens, spans).</p></div>', unsafe_allow_html=True)
