@@ -481,7 +481,7 @@ elif s == 10:
 elif s == 11:
     st.write("")
     st.markdown('<div class="slide-title-case">Demonstração Prática</div><div class="accent-bar"></div>', unsafe_allow_html=True)
-    st.markdown('<p style="color:#38bdf8;font-size:1.15rem;font-weight:600;">https://colab.research.google.com/  (Notebook de Tracing + Evals + UMAP com Arize Phoenix)</p>', unsafe_allow_html=True)
+    st.markdown('<p style="color:#38bdf8;font-size:1.15rem;font-weight:600;">https://colab.research.google.com/drive/1m7n3qPLq5Yeb9bZo1z_I5Spsl-E_5adb)</p>', unsafe_allow_html=True)
     st.write("")
     if st.button("▶ Simular execução rápida do Phoenix aqui no slide"):
         st.success("`px.launch_app()` iniciado · 3 traces OpenTelemetry capturados · Drift de cluster analisado em 0.14s!")
