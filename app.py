@@ -347,6 +347,9 @@ elif s == 5:
               <li>Impossibilidade de comprovar conformidade diante de reguladores e auditores.</li>
             </ul>
           </div>
+          <div style="font-size:0.84rem;color:#94a3b8;border-top:1px solid rgba(255,255,255,0.12);padding-top:10px;margin-top:14px;">
+            Fonte: <a href="https://safelevel.com.br/ia-sem-governanca-virou-passivo-juridico-o-que-o-processo-contra-a-openai-ensina-as-empresas/" target="_blank" style="color:#38bdf8;text-decoration:underline;">SafeLevel — IA sem governança virou passivo jurídico: o que o processo contra a OpenAI ensina às empresas</a>
+          </div>
         </div>
         """,
         unsafe_allow_html=True,
