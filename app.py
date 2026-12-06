@@ -279,7 +279,7 @@ elif s == 3:
         )
 
 elif s == 4:
-    st.markdown('<div class="slide-title">PLATAFORMAS DE TESTE</div><div class="accent-bar"></div>', unsafe_allow_html=True)
+    st.markdown('<div class="slide-title">DETALHANDO O PROBLEMA</div><div class="accent-bar"></div>', unsafe_allow_html=True)
     c1, c2 = st.columns([1.1, 1], gap="large", vertical_alignment="top")
     with c1:
         exame_uri = _img_data_uri("exame_agentes.png")
